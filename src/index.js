@@ -3,7 +3,7 @@ import { menuTab } from './menu.js';
 import { aboutTab } from './about.js';
 import './styles.css';
 
-homeTab();
+menuTab();
 
 document.getElementById('home-button').addEventListener('click', () => {
 	homeTab();

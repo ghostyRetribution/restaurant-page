@@ -57,3 +57,21 @@ main {
 #home-content section a {
 	font-size: 11px;
 }
+
+#menu-content {
+	display: grid;
+	place-items: center;
+	text-align: center;
+	grid-template-columns: repeat(3, 1fr);
+	height: 100%;
+	width: 60%;
+	background-color: pink;
+}
+
+#menu-content .box {
+	display: grid;
+	place-items: center;
+	background-color: red;
+	height: 200px;
+	width: 200px;
+}
